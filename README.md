@@ -1,127 +1,37 @@
+# Customer Churn Prediction and Survival Analysis
 
-# Customer-Churn-Prediction-using-ANN
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/) [![Jupyter](https://img.shields.io/badge/Notebooks-Jupyter-orange?logo=jupyter&logoColor=white)](https://jupyter.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-![1_Dvx1j18vyKyvLlIpxzVSmQ](https://user-images.githubusercontent.com/81983943/152379522-34526320-beba-41ab-9a15-bd232f24dad6.png)
+A customer-retention analytics project combining churn classification with survival analysis. The notebooks use customer account, service, billing, and tenure information to explore churn risk and customer retention over time.
 
-**Introduction**
+## Project contents
 
-Churn prediction is probably one of the most important applications of data science in the commercial sector. The thing which makes it popular is that its effects are more tangible to comprehend and it plays a major factor in the overall profits earned by the business.
+<details open>
+<summary>Explore the data and notebooks</summary>
 
-**What exactly is Churn Prediction?**
+| File | Description |
+| --- | --- |
+| [`Customer_Churn_Prediction_using_ANN (1).ipynb`](Customer_Churn_Prediction_using_ANN%20(1).ipynb) | Churn prediction workflow. The original project describes class balancing, Random Forest, hyperparameter tuning, and an Artificial Neural Network. |
+| [`Survival Analysis.ipynb`](Survival%20Analysis.ipynb) | Survival analysis of customer churn. |
+| [`WA_Fn-UseC_-Telco-Customer-Churn.csv`](WA_Fn-UseC_-Telco-Customer-Churn.csv) | Customer churn dataset used by the notebooks. |
 
-Churn is defined in business terms as ‘when a client cancels a subscription to a service they have been using.’ A common example is people cancelling Spotify/Netflix subscriptions. So, Churn Prediction is essentially predicting which clients are most likely to cancel a subscription i.e ‘leave a company’ based on their usage of the service.
+</details>
 
-From a company point of view, it is necessary to gain this information because acquiring new customers is often arduous and costlier than retaining old ones. Hence, the insights gained from Churn Prediction helps them to focus more on the customers that are at a high risk of leaving.
+## Getting started
 
-The output in the case of Churn prediction is a simple yes or a no. That makes it a classification problem where you have to predict 1 if the customer is likely to churn and 0 otherwise.
+1. Clone the repository and open it in JupyterLab or Jupyter Notebook.
+2. Keep the CSV file in the repository root, then open the notebook you want to run.
+3. Execute cells in order and install the Python packages imported by the notebook as needed.
 
--------------------------gender-- Whether the customer is a male or a female
+```bash
+python -m venv .venv
+# Activate the environment, then install Jupyter and notebook-specific packages.
+python -m pip install jupyter
+jupyter lab
+```
 
-                      |
-                      |
-                      |
--------------------------SeniorCitizen-- Whether the customer is a senior citizen or not (1, 0)
+Churn scores and survival estimates are analytical outputs, not guarantees about individual customer behavior. Use them responsibly and consider privacy, fairness, and appropriate validation before any operational use.
 
-                      |
-                      |
-                      |
--------------------------Partner-- Whether the customer has a partner or not (Yes, No)
+## License
 
-                      |
-                      |
-                      |
--------------------------Dependents-- Whether the customer has dependents or not (Yes, No)
-
-                      |
-                      |
-                      |
--------------------------tenure-- Number of months the customer has stayed with the company
-
-                      |
-                      |
-                      |
--------------------------PhoneService-- Whether the customer has a phone service or not (Yes, No)
-
-                      |
-                      |
-                      |
--------------------------MultipleLines-- Whether the customer has multiple lines or not (Yes, No, No phone service)
-
-                      |
-                      |
-                      |
--------------------------InternetService-- Customer’s internet service provider (DSL, Fiber optic, No)
-
-                      |
-                      |
-                      |
--------------------------OnlineSecurity-- Whether the customer has online security or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------OnlineBackup-- Whether the customer has online backup or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------DeviceProtection-- Whether the customer has device protection or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------TechSupport-- Whether the customer has tech support or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------StreamingTV-- Whether the customer has streaming TV or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------StreamingMovies-- Whether the customer has streaming movies or not (Yes, No, No internet service)
-
-                      |
-                      |
-                      |
--------------------------Contract-- The contract term of the customer (Month-to-month, One year, Two year)
-
-                      |
-                      |
-                      |
--------------------------PaperlessBilling-- Whether the customer has paperless billing or not (Yes, No)
-
-                      |
-                      |
-                      |
--------------------------PaymentMethod-- The customer’s payment method (Electronic check, Mailed check, Bank transfer (automatic), Credit card (automatic))
-
-                      |
-                      |
-                      |
--------------------------MonthlyCharges-- The amount charged to the customer monthly
-
-                      |
-                      |
-                      |
--------------------------TotalCharges-- The total amount charged to the customer
-
-                      |
-                      |
-                      |  
--------------------------Churn-- Whether the customer churned or not (Yes or No)
-
-
-# Used-------
-             |--->1-  Balancing Data Set
-             |
-             |-->2-  Random Forest Classifier
-             |
-             |-->3-  Hyper Parameter Tuning
-             |
-             |-->4- Artificial Neural Network
-             
-# ANN model-----
-
-![download](https://user-images.githubusercontent.com/81983943/152382914-264a80f7-2199-421c-ac4a-aa96949699cd.jpg)
+Project code is available under the [MIT License](LICENSE). Dataset rights and terms are separate from the code license.

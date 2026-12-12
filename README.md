@@ -31,7 +31,3 @@ jupyter lab
 ```
 
 Churn scores and survival estimates are analytical outputs, not guarantees about individual customer behavior. Use them responsibly and consider privacy, fairness, and appropriate validation before any operational use.
-
-## License
-
-Project code is available under the [MIT License](LICENSE). Dataset rights and terms are separate from the code license.
